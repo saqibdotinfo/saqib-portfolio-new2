@@ -1,22 +1,1194 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Saqib Muhammad - Cybersecurity, IT Audit, GRC and Microsoft Cloud Security professional. CISA, ISO 27001 Senior Lead Auditor, MCT.">
-<meta name="theme-color" content="#07172d">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Saqib Muhammad | Cybersecurity, IT Audit & GRC</title>
-<link rel="icon" href="assets/saqib-portrait.jpg" type="image/jpeg">
+
+<meta name="description"
+content="Saqib Muhammad - Cybersecurity, IT Audit, GRC and Microsoft Cloud Security Professional. CISA, ISO 27001 Senior Lead Auditor and Microsoft Certified Trainer.">
+
 <style>
-:root{--bg:#07172d;--panel:#0d2944;--panel2:#102f4d;--text:#f2f8ff;--muted:#bed1df;--teal:#3ee0c6;--line:#ffffff20}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.65 system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--bg);color:var(--text)}a{color:inherit}a:focus-visible{outline:3px solid var(--teal);outline-offset:4px}header{position:sticky;top:0;z-index:5;background:#07172deb;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav{max-width:1180px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:15px;padding:16px 24px}.brand{font-weight:850;letter-spacing:.04em;text-decoration:none}.brand b{color:var(--teal)}nav{display:flex;flex-wrap:wrap;gap:17px}nav a{text-decoration:none;font-size:14px;color:#d4e6f1}nav a:hover{color:var(--teal)}.wrap{max-width:1180px;margin:auto;padding:0 24px}.hero{background:radial-gradient(ellipse at 85% 20%,#16618488,transparent 45%),radial-gradient(ellipse at 5% 100%,#17496e,transparent 48%),var(--bg)}.hero-grid{display:grid;grid-template-columns:1.25fr .8fr;gap:55px;align-items:center;padding-top:75px;padding-bottom:85px;min-height:650px}.eyebrow{color:var(--teal);text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:800}h1{font-size:clamp(42px,5.4vw,72px);line-height:1.07;letter-spacing:-.045em;margin:18px 0}h1 em{font-style:normal;color:var(--teal)}.lead{font-size:19px;color:#d1e0ed;max-width:630px}.chips{display:flex;flex-wrap:wrap;gap:9px;margin:24px 0}.chip{font-size:12px;border:1px solid #4cdcc96b;border-radius:30px;padding:6px 12px;background:#10505a44;color:#dcfffa}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.btn{display:inline-block;padding:12px 20px;border-radius:9px;text-decoration:none;font-weight:800;background:var(--teal);color:#06253a;border:1px solid var(--teal);transition:transform .2s}.btn:hover{transform:translateY(-3px)}.btn.secondary{background:transparent;color:white;border-color:#87a7bc}.portrait-frame{padding:12px;border-radius:28px;background:linear-gradient(140deg,#3de0c6,#256c92,#0c2846);box-shadow:0 30px 70px #0007;max-width:390px;margin:auto}.portrait-frame img{width:100%;display:block;aspect-ratio:4/4.5;object-fit:cover;object-position:center top;border-radius:18px;background:#fff}.photo-caption{text-align:center;font-size:12px;padding:9px 0 2px;color:#e6faff;letter-spacing:.08em}.section{padding:85px 0}.section.alt{background:#0b213a}.section h2{font-size:clamp(28px,3.5vw,42px);line-height:1.15;margin:10px 0 22px}.intro{max-width:850px;color:var(--muted);font-size:17px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}.stat{padding:24px;background:#ffffff0b;border-left:3px solid var(--teal)}.stat strong{display:block;font-size:29px;color:var(--teal)}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:25px;border-radius:17px;border:1px solid var(--line);background:linear-gradient(145deg,#133958,#0b243d);transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-5px);border-color:var(--teal)}.card .symbol{font-size:28px}.card h3{margin:12px 0 8px;font-size:20px}.card p{color:var(--muted);margin:0}.timeline{border-left:2px solid #3ee0c677;padding-left:27px}.role{position:relative;margin-bottom:27px}.role:before{content:"";position:absolute;left:-35px;top:9px;width:13px;height:13px;background:var(--teal);border-radius:50%}.role h3{margin:0}.role small{color:var(--teal)}.role p{margin:6px 0;color:var(--muted)}.credentials{display:flex;gap:12px;flex-wrap:wrap}.credential{background:#ffffff0c;border:1px solid #ffffff2b;border-radius:10px;padding:13px 17px}.contact{padding:42px;border-radius:22px;background:linear-gradient(120deg,#12516a,#123354);display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}.contact h2{margin:0 0 10px}.contact p{color:#d9e9f4;max-width:650px}footer{padding:30px;text-align:center;color:#9fb9ca;font-size:13px}@media(max-width:800px){.hero-grid{grid-template-columns:1fr;gap:28px;min-height:0;padding:55px 24px}.portrait-frame{max-width:320px}.cards{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.nav{align-items:flex-start;flex-direction:column}.cards,.stats{grid-template-columns:1fr}.section{padding:60px 0}.contact{padding:26px}nav{gap:12px}}
+
+/* =========================
+   GLOBAL DESIGN
+========================= */
+
+:root {
+  --navy: #071a30;
+  --navy-light: #102f4d;
+  --teal: #36ddc3;
+  --white: #f7fbff;
+  --muted: #bfd1e0;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #071a30;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.nav {
+  max-width: 1180px;
+  margin: auto;
+  padding: 20px 28px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand span {
+  color: var(--teal);
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+}
+
+nav a {
+  text-decoration: none;
+  font-size: 14px;
+  color: #d4e4f0;
+}
+
+nav a:hover {
+  color: var(--teal);
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.wrap {
+  max-width: 1180px;
+  margin: auto;
+  padding: 0 28px;
+}
+
+.section {
+  padding: 80px 0;
+  scroll-margin-top: 85px;
+}
+
+.section.alt {
+  background: #0b263f;
+}
+
+.section h2 {
+  font-size: 36px;
+  line-height: 1.2;
+  margin: 12px 0 25px;
+}
+
+.eyebrow {
+  color: var(--teal);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+  background:
+    radial-gradient(
+      ellipse at 80% 40%,
+      rgba(23,97,123,0.35),
+      transparent 45%
+    ),
+    linear-gradient(135deg,#071a30,#0c2d4b);
+}
+
+.hero-grid {
+  display: grid;
+
+  grid-template-columns: 1.2fr 0.8fr;
+
+  align-items: center;
+
+  gap: 40px;
+
+  min-height: 480px;
+
+  padding-top: 45px;
+  padding-bottom: 45px;
+}
+
+.hero h1 {
+  font-size: clamp(38px,4.5vw,62px);
+  line-height: 1.12;
+  letter-spacing: -2px;
+  margin: 18px 0 22px;
+}
+
+.hero h1 em {
+  color: var(--teal);
+  font-style: normal;
+}
+
+.lead {
+  font-size: 18px;
+  color: #d5e3ef;
+  max-width: 680px;
+}
+
+/* =========================
+   CERTIFICATION BADGES
+========================= */
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 24px 0;
+}
+
+.chip {
+  font-size: 12px;
+
+  border: 1px solid rgba(54,221,195,0.5);
+
+  background: rgba(10,93,92,0.2);
+
+  border-radius: 30px;
+
+  padding: 7px 13px;
+
+  color: #d9fff7;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.btn {
+  display: inline-block;
+
+  padding: 13px 22px;
+
+  border-radius: 9px;
+
+  text-decoration: none;
+
+  font-weight: 700;
+
+  background: var(--teal);
+
+  color: #062437;
+
+  border: 1px solid var(--teal);
+
+  transition: transform 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: white;
+  border-color: #87a9bc;
+}
+
+/* =========================
+   PROFESSIONAL PHOTO
+   FIXED COMPACT FRAME
+========================= */
+
+.portrait-frame {
+  width: 300px;
+
+  max-width: 100%;
+
+  height: 340px;
+
+  padding: 7px;
+
+  border: 2px solid #36ddc3;
+
+  border-radius: 22px;
+
+  background: #ffffff;
+
+  margin: auto;
+
+  overflow: hidden;
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.25);
+}
+
+.portrait-frame img {
+  display: block;
+
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover;
+
+  object-position: center 20%;
+
+  border-radius: 14px;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.intro {
+  max-width: 900px;
+  color: var(--muted);
+  font-size: 17px;
+}
+
+.stats {
+  display: grid;
+
+  grid-template-columns: repeat(3,1fr);
+
+  gap: 18px;
+
+  margin-top: 35px;
+}
+
+.stat {
+  background: rgba(255,255,255,0.05);
+
+  border-left: 3px solid var(--teal);
+
+  padding: 25px;
+}
+
+.stat strong {
+  display: block;
+
+  color: var(--teal);
+
+  font-size: 30px;
+}
+
+/* =========================
+   EXPERTISE CARDS
+========================= */
+
+.cards {
+  display: grid;
+
+  grid-template-columns: repeat(3,1fr);
+
+  gap: 20px;
+}
+
+.card {
+  padding: 28px;
+
+  background:
+    linear-gradient(145deg,#153a58,#0c253d);
+
+  border: 1px solid rgba(255,255,255,0.12);
+
+  border-radius: 16px;
+
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin: 12px 0;
+}
+
+.card p {
+  color: var(--muted);
+}
+
+.symbol {
+  font-size: 28px;
+}
+
+/* =========================
+   EXPERIENCE TIMELINE
+========================= */
+
+.timeline {
+  border-left: 2px solid var(--teal);
+
+  padding-left: 28px;
+
+  max-width: 950px;
+}
+
+.role {
+  position: relative;
+
+  margin-bottom: 30px;
+}
+
+.role::before {
+  content: "";
+
+  position: absolute;
+
+  left: -36px;
+  top: 8px;
+
+  width: 13px;
+  height: 13px;
+
+  background: var(--teal);
+
+  border-radius: 50%;
+}
+
+.role h3 {
+  margin: 0;
+}
+
+.role small {
+  color: var(--teal);
+}
+
+.role p {
+  color: var(--muted);
+}
+
+/* =========================
+   CERTIFICATIONS
+========================= */
+
+.credential-grid {
+  display: grid;
+
+  grid-template-columns: repeat(2,1fr);
+
+  gap: 20px;
+}
+
+.credential-box {
+  background: rgba(255,255,255,0.05);
+
+  border: 1px solid rgba(255,255,255,0.12);
+
+  padding: 26px;
+
+  border-radius: 15px;
+}
+
+.credential-box h3 {
+  color: #a7fff0;
+}
+
+.credential-box li {
+  margin-bottom: 8px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-panel {
+  background:
+    linear-gradient(120deg,#0d5268,#143653);
+
+  padding: 45px;
+
+  border-radius: 22px;
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  gap: 25px;
+
+  flex-wrap: wrap;
+}
+
+.contact-panel p {
+  max-width: 650px;
+  color: #dbeaf3;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  text-align: center;
+
+  color: #9fb9ca;
+
+  padding: 30px;
+
+  font-size: 13px;
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 880px) {
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+
+    min-height: auto;
+
+    gap: 30px;
+  }
+
+  .portrait-frame {
+    width: 260px;
+    height: 300px;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .cards,
+  .stats,
+  .credential-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
+
+  .contact-panel {
+    padding: 28px;
+  }
+
+}
+
 </style>
-</head><body>
-<header><div class="nav"><a href="#home" class="brand">SAQIB<b>.</b>MUHAMMAD</a><nav aria-label="Main navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#experience">Experience</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav></div></header>
+
+</head>
+
+<body>
+
+<!-- =========================
+     NAVIGATION
+========================= -->
+
+<header>
+
+<div class="nav">
+
+<a href="#home" class="brand">
+SAQIB<span>.</span>MUHAMMAD
+</a>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#expertise">Expertise</a>
+<a href="#experience">Experience</a>
+<a href="#credentials">Credentials</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
 <main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><div class="eyebrow">Cybersecurity · IT Audit · GRC</div><h1>Securing what <em>matters.</em><br>Empowering what's next.</h1><p class="lead">I'm <strong>Saqib Muhammad</strong>, a cybersecurity, IT audit and Microsoft cloud security professional with 16+ years of experience across enterprise technology, governance and risk management.</p><div class="chips"><span class="chip">CISA</span><span class="chip">ISO/IEC 27001 Senior Lead Auditor</span><span class="chip">Microsoft Certified Trainer</span></div><div class="actions"><a class="btn" href="https://outlook.office.com/bookwithme/user/cc3253370f764aa6a13a33c3b016c8cd@Mstservices.pk/meetingtype/36NqePxHVkKppHFbgNWL6A2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink" target="_blank" rel="noopener noreferrer">Book a Consultation ↗</a><a class="btn secondary" href="https://pk.linkedin.com/in/smuhammad137" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div><div class="portrait-frame"><img src="assets/saqib-portrait.jpg" alt="Professional portrait supplied for Saqib Muhammad's portfolio" width="1024" height="1127"><div class="photo-caption">SAQIB MUHAMMAD · ISLAMABAD</div></div></div></section>
-<section class="section" id="about"><div class="wrap"><div class="eyebrow">01 / About</div><h2>Technology expertise with a security-first mindset.</h2><p class="intro">My career spans information security governance, IT auditing, Microsoft 365 and Azure administration, enterprise infrastructure, and nationwide CDN field engineering. I have held roles at Grant Thornton Anjum Rahman, supported Akamai Technologies' infrastructure across Pakistan, and founded MST Services Pakistan and Skills Share Hub.</p><div class="stats"><div class="stat"><strong>16+</strong>Years of IT and cybersecurity experience</div><div class="stat"><strong>2020</strong>Active Microsoft Certified Trainer since May 2020</div><div class="stat"><strong>2028</strong>Current MCT membership through January 2028</div></div></div></section>
-<section class="section alt" id="expertise"><div class="wrap"><div class="eyebrow">02 / Expertise</div><h2>What I bring to the table</h2><div class="cards"><article class="card"><div class="symbol">🛡️</div><h3>Cybersecurity &amp; GRC</h3><p>ISO 27001, security governance, risk assessments, ISMS, policies and control frameworks.</p></article><article class="card"><div class="symbol">📋</div><h3>IT Audit &amp; Assurance</h3><p>IT general controls, application control testing, compliance and third-party risk reviews.</p></article><article class="card"><div class="symbol">☁️</div><h3>Microsoft Cloud</h3><p>Azure, Microsoft 365, Entra ID, Intune and secure enterprise administration.</p></article><article class="card"><div class="symbol">🖧</div><h3>Infrastructure &amp; CDN</h3><p>Data center operations, server deployments, networking and infrastructure lifecycle management.</p></article><article class="card"><div class="symbol">🎓</div><h3>Training &amp; Mentorship</h3><p>Microsoft technology training, certification preparation and professional development.</p></article><article class="card"><div class="symbol">🔐</div><h3>Security Resilience</h3><p>Incident response planning, business continuity, disaster recovery and awareness programs.</p></article></div></div></section>
-<section class="section" id="experience"><div class="wrap"><div class="eyebrow">03 / Career</div><h2>Selected professional experience</h2><div class="timeline"><div class="role"><h3>Akamai Technologies</h3><small>Field Tech Engineer · Aug 2022 – Present</small><p>CDN and data center infrastructure deployments, surveys, maintenance, troubleshooting and recovery across Pakistan.</p></div><div class="role"><h3>Grant Thornton Anjum Rahman</h3><small>IT Security Lead &amp; IT Auditor · Aug 2022 – Jul 2024</small><p>ITGC testing, security governance, risk reviews, cloud security and compliance assessments.</p></div><div class="role"><h3>MST Services Pakistan</h3><small>Founder · Jan 2022 – Present</small><p>Cybersecurity, IT audit, GRC and infrastructure consulting.</p></div><div class="role"><h3>Skills Share Hub</h3><small>Founder &amp; Microsoft Certified Trainer · Sep 2020 – Present</small><p>Microsoft technology education, workshops and certification-focused mentoring.</p></div><div class="role"><h3>Grant Thornton Anjum Rahman</h3><small>IT Administrator / IT Officer · Aug 2016 – Aug 2022</small><p>Enterprise infrastructure, Microsoft cloud administration, network security, backups and resilience.</p></div></div></div></section>
-<section class="section alt" id="credentials"><div class="wrap"><div class="eyebrow">04 / Credentials</div><h2>Qualifications &amp; affiliations</h2><div class="credentials"><span class="credential">CISA</span><span class="credential">ISO/IEC 27001 Senior Lead Auditor</span><span class="credential">Microsoft Certified Trainer (MCT)</span><span class="credential">Azure Security Engineer Associate</span><span class="credential">Azure Administrator Associate</span><span class="credential">Endpoint Administrator Associate</span><span class="credential">CCNA</span></div><p class="intro" style="margin-top:28px">BS Information Technology, Virtual University of Pakistan. Treasurer, ISACA Islamabad Chapter (as listed on professional profile). MCT membership: 30 December 2026 to 21 January 2028.</p></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="contact"><div><div class="eyebrow">05 / Contact</div><h2>Let's build something secure.</h2><p>For cybersecurity consulting, IT audit, Microsoft cloud security, technical training or professional collaboration.</p><p><a href="mailto:saqib@saqib.info">saqib@saqib.info</a> · Islamabad, Pakistan</p></div><a class="btn" href="https://outlook.office.com/bookwithme/user/cc3253370f764aa6a13a33c3b016c8cd@Mstservices.pk/meetingtype/36NqePxHVkKppHFbgNWL6A2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink" target="_blank" rel="noopener noreferrer">Book a Consultation ↗</a></div></div></section>
-</main><footer>© Saqib Muhammad · <a href="https://www.saqib.info/">saqib.info</a> · <a href="https://pk.linkedin.com/in/smuhammad137">LinkedIn</a></footer>
-</body></html>
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero" id="home">
+
+<div class="wrap hero-grid">
+
+<div>
+
+<div class="eyebrow">
+Cybersecurity · IT Audit · GRC
+</div>
+
+<h1>
+Securing what <em>matters.</em>
+<br>
+Empowering what's next.
+</h1>
+
+<p class="lead">
+
+I'm <strong>Saqib Muhammad</strong>,
+a cybersecurity, IT audit and Microsoft cloud
+security professional with over
+<strong>16 years of experience</strong>
+in enterprise technology, governance and
+risk management.
+
+</p>
+
+<div class="chips">
+
+<span class="chip">CISA</span>
+
+<span class="chip">
+ISO/IEC 27001 Senior Lead Auditor
+</span>
+
+<span class="chip">
+Microsoft Certified Trainer
+</span>
+
+</div>
+
+<div class="buttons">
+
+<a class="btn"
+href="https://outlook.office.com/bookwithme/user/cc3253370f764aa6a13a33c3b016c8cd@Mstservices.pk/meetingtype/36NqePxHVkKppHFbgNWL6A2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink"
+target="_blank"
+rel="noopener noreferrer">
+
+Book a Consultation ↗
+
+</a>
+
+<a class="btn ghost"
+href="https://pk.linkedin.com/in/smuhammad137"
+target="_blank"
+rel="noopener noreferrer">
+
+View LinkedIn ↗
+
+</a>
+
+</div>
+
+</div>
+
+
+<!-- PROFESSIONAL PHOTO -->
+
+<div class="portrait-frame">
+
+<img
+src="assets/saqib-portrait.jpg"
+alt="Saqib Muhammad professional portrait">
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT
+========================= -->
+
+<section class="section" id="about">
+
+<div class="wrap">
+
+<div class="eyebrow">
+01 / About
+</div>
+
+<h2>
+Technology Expertise. Security-First Thinking.
+</h2>
+
+<p class="intro">
+
+I am a cybersecurity, IT audit and governance,
+risk and compliance professional with extensive
+experience in enterprise IT operations,
+information security management and
+Microsoft cloud technologies.
+
+My professional background includes
+Grant Thornton Anjum Rahman,
+Akamai Technologies,
+MST Services Pakistan and Skills Share Hub.
+
+</p>
+
+<div class="stats">
+
+<div class="stat">
+
+<strong>16+</strong>
+
+Years in IT and Cybersecurity
+
+</div>
+
+<div class="stat">
+
+<strong>2020</strong>
+
+Active Microsoft Certified Trainer Since
+
+</div>
+
+<div class="stat">
+
+<strong>2028</strong>
+
+Current MCT Membership Valid Until
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     EXPERTISE
+========================= -->
+
+<section class="section alt" id="expertise">
+
+<div class="wrap">
+
+<div class="eyebrow">
+02 / Expertise
+</div>
+
+<h2>
+Core Professional Capabilities
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<div class="symbol">🛡️</div>
+
+<h3>Cybersecurity Governance</h3>
+
+<p>
+Information security strategy,
+ISO/IEC 27001, ISMS,
+cybersecurity risk assessments
+and security policy development.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="symbol">📋</div>
+
+<h3>IT Audit &amp; GRC</h3>
+
+<p>
+IT general controls,
+application control testing,
+audit readiness,
+compliance assessments
+and third-party risk management.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="symbol">☁️</div>
+
+<h3>Microsoft Cloud Security</h3>
+
+<p>
+Microsoft Azure,
+Microsoft 365,
+Microsoft Entra ID,
+Microsoft Intune,
+identity management
+and endpoint security.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="symbol">🖧</div>
+
+<h3>Enterprise Infrastructure</h3>
+
+<p>
+Windows Server,
+network administration,
+data center infrastructure,
+CDN technologies
+and enterprise systems.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="symbol">🔐</div>
+
+<h3>Security Resilience</h3>
+
+<p>
+Incident response,
+business continuity,
+disaster recovery,
+security assessments
+and risk mitigation.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<div class="symbol">🎓</div>
+
+<h3>Technical Training</h3>
+
+<p>
+Microsoft certification preparation,
+technical workshops,
+professional mentoring
+and IT skills development.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     EXPERIENCE
+========================= -->
+
+<section class="section" id="experience">
+
+<div class="wrap">
+
+<div class="eyebrow">
+03 / Experience
+</div>
+
+<h2>
+Professional Career Journey
+</h2>
+
+<div class="timeline">
+
+
+<div class="role">
+
+<h3>Akamai Technologies</h3>
+
+<small>
+Field Tech Engineer | Aug 2022 – Present
+</small>
+
+<p>
+Supporting CDN infrastructure,
+data center operations,
+server deployments,
+maintenance and technical
+infrastructure across Pakistan.
+</p>
+
+</div>
+
+
+<div class="role">
+
+<h3>Grant Thornton Anjum Rahman</h3>
+
+<small>
+IT Security Lead &amp; IT Auditor |
+Aug 2022 – Jul 2024
+</small>
+
+<p>
+IT auditing, information security governance,
+risk assessments,
+security reviews and compliance activities.
+</p>
+
+</div>
+
+
+<div class="role">
+
+<h3>MST Services Pakistan</h3>
+
+<small>
+Founder | Jan 2022 – Present
+</small>
+
+<p>
+Cybersecurity consulting,
+IT audit, information security,
+governance, risk and compliance.
+</p>
+
+</div>
+
+
+<div class="role">
+
+<h3>Skills Share Hub</h3>
+
+<small>
+Founder &amp; Microsoft Certified Trainer |
+Sep 2020 – Present
+</small>
+
+<p>
+Microsoft Azure,
+Microsoft 365,
+technical training,
+certification preparation
+and professional mentoring.
+</p>
+
+</div>
+
+
+<div class="role">
+
+<h3>Grant Thornton Anjum Rahman</h3>
+
+<small>
+Information Technology Administrator |
+Aug 2018 – Aug 2022
+</small>
+
+<p>
+Enterprise infrastructure administration,
+Microsoft cloud technologies,
+network security,
+backup solutions and virtualization.
+</p>
+
+</div>
+
+
+<div class="role">
+
+<h3>Grant Thornton Anjum Rahman</h3>
+
+<small>
+Information Technology Officer |
+Aug 2016 – Aug 2018
+</small>
+
+<p>
+Enterprise systems support,
+networking,
+backup management,
+technical troubleshooting
+and infrastructure maintenance.
+</p>
+
+</div>
+
+
+<div class="role">
+
+<h3>Corvit System</h3>
+
+<small>
+Microsoft Certified Trainer |
+Jun 2012 – Dec 2021
+</small>
+
+<p>
+Technical training,
+Microsoft systems administration,
+networking and infrastructure security.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CERTIFICATIONS
+========================= -->
+
+<section class="section alt" id="credentials">
+
+<div class="wrap">
+
+<div class="eyebrow">
+04 / Credentials
+</div>
+
+<h2>
+Certifications &amp; Education
+</h2>
+
+<div class="credential-grid">
+
+
+<div class="credential-box">
+
+<h3>Information Security &amp; Audit</h3>
+
+<ul>
+
+<li>Certified Information Systems Auditor (CISA)</li>
+
+<li>ISO/IEC 27001 Senior Lead Auditor</li>
+
+<li>IT Governance, Risk &amp; Compliance</li>
+
+</ul>
+
+</div>
+
+
+<div class="credential-box">
+
+<h3>Microsoft Certifications</h3>
+
+<ul>
+
+<li>Microsoft Certified Trainer (MCT)</li>
+
+<li>Azure Security Engineer Associate (AZ-500)</li>
+
+<li>Azure Administrator Associate (AZ-104)</li>
+
+<li>Endpoint Administrator Associate (MD-102)</li>
+
+<li>Microsoft Certified Solutions Expert (MCSE)</li>
+
+<li>Microsoft Certified Solutions Associate (MCSA)</li>
+
+</ul>
+
+</div>
+
+
+<div class="credential-box">
+
+<h3>Education</h3>
+
+<p>
+
+Bachelor of Science in Information Technology
+
+<br>
+
+Virtual University of Pakistan
+
+</p>
+
+</div>
+
+
+<div class="credential-box">
+
+<h3>Professional Affiliation</h3>
+
+<p>
+Treasurer, ISACA Islamabad Chapter
+</p>
+
+<p>
+Founder, MST Services Pakistan
+</p>
+
+<p>
+Founder, Skills Share Hub
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section class="section" id="contact">
+
+<div class="wrap">
+
+<div class="contact-panel">
+
+<div>
+
+<div class="eyebrow">
+05 / Contact
+</div>
+
+<h2>
+Let's Build Something Secure.
+</h2>
+
+<p>
+
+For cybersecurity consulting,
+IT auditing,
+Microsoft cloud security,
+technical training
+or professional collaboration.
+
+</p>
+
+<p>
+
+Email:
+
+<a href="mailto:saqib@saqib.info">
+saqib@saqib.info
+</a>
+
+<br>
+
+Location: Islamabad, Pakistan
+
+</p>
+
+</div>
+
+
+<a class="btn"
+
+href="https://outlook.office.com/bookwithme/user/cc3253370f764aa6a13a33c3b016c8cd@Mstservices.pk/meetingtype/36NqePxHVkKppHFbgNWL6A2?anonymous&amp;ismsaljsauthenabled&amp;ep=mlink"
+
+target="_blank"
+
+rel="noopener noreferrer">
+
+Book a Consultation ↗
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+© Saqib Muhammad
+
+<br>
+
+<a href="https://www.saqib.info/">
+www.saqib.info
+</a>
+
+|
+
+<a href="https://pk.linkedin.com/in/smuhammad137">
+LinkedIn
+</a>
+
+</footer>
+
+</body>
+
+</html>
